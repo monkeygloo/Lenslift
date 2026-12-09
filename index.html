@@ -172,7 +172,7 @@
                             width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                     </div>
                     <p class="text-slate-500 text-[10px] font-bold uppercase tracking-widest text-center italic leading-relaxed">
-                        * Locations beyond this zone or requiring toll crossings are subject to a small travel fee.
+- Locations beyond this zone or requiring toll crossings are subject to a small travel fee.
                     </p>
                 </div>
 
@@ -231,13 +231,42 @@
         <img src="lenslift2 (2).png" alt="LensLift" class="h-16 w-auto mx-auto mb-6 text-center">
         <p class="text-[#3b82f6] font-extrabold text-3xl tracking-tighter mb-2 uppercase">LensLift Mobile</p>
         <p class="mb-8 text-slate-400 font-bold uppercase text-xs tracking-widest italic">Brooklyn | Queens | Manhattan</p>
-        <div class="flex justify-center space-x-8 text-white font-bold text-[10px] uppercase tracking-[0.3em]">
+        <div class="flex flex-wrap justify-center gap-x-8 gap-y-4 text-white font-bold text-[10px] uppercase tracking-[0.3em]">
             <a href="#method" class="hover:text-[#3b82f6] transition">Method</a>
             <a href="#gallery" class="hover:text-[#3b82f6] transition">Gallery</a>
             <a href="#pricing" class="hover:text-[#3b82f6] transition">Pricing</a>
             <a href="#faq" class="hover:text-[#3b82f6] transition">FAQ</a>
+            <a href="privacy.html" class="hover:text-[#3b82f6] transition">Privacy Policy</a>
+            <a href="terms.html" class="hover:text-[#3b82f6] transition">Terms of Service</a>
         </div>
     </footer>
+
+    <!-- HelpJet AI Assistant Widget -->
+    <script>
+      // HelpJet Widget Loader
+      (function(w, d, s, botId) {
+        // Prevent double loading
+        if (w.HelpJet && w.HelpJet.loaded) {
+          console.warn('HelpJet widget already loaded');
+          return;
+        }
+
+        // Create script element
+        var js = d.createElement(s);
+        js.async = true;
+        // Tells HelpJet which site loaded it (origin only, never the page path).
+        js.referrerPolicy = 'strict-origin-when-cross-origin';
+        js.src = 'https://app.helpjet.com/api/widget/loader.js?botId=' + botId;
+        js.onerror = function() {
+          console.error('Failed to load HelpJet widget');
+        };
+
+        // Insert script
+        var fjs = d.getElementsByTagName(s)[0];
+        fjs.parentNode.insertBefore(js, fjs);
+
+      })(window, document, 'script', 'jh77ay94n8gdg1ye9h1pmjehbx8krtj0');
+    </script>
 
 </body>
 </html>
